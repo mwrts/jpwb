@@ -1,0 +1,16 @@
+.word {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.word:hover {
+  background-color: #555;
+}
+
+.word.learning {
+  background-color: rgba(255, 255, 0, 0.3);
+}
+
+.word.learnt {
+  background-color: rgba(0, 255, 0, 0.3);
+}
